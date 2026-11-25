@@ -1,5 +1,5 @@
 # opentobey-spiderman-trilogy
-## Spider-Man: The Movie 1-2-3 
+## Spider-Man The Movie - Spider-Man The Movie Trilogy
 A recreation of *Spider-Man: The Movie*, *Spider-Man 2*, and *Spider-Man 3* — all three movies rebuilt in the **first game's engine** (*Spider-Man: The Movie*, 2002), so they can be extended, modded, and preserved.
 
 ---
