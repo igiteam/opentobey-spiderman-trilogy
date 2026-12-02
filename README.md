@@ -26,6 +26,8 @@ All three Spider-Man movie games, recreated on the original *Spider-Man: The Mov
 
 [![Spider-Man: The Movie Game - Intro (1080p)](https://img.youtube.com/vi/y_UciZGfz0Y/maxresdefault.jpg)](https://ytembed.macosxjs.com/?eV9VY2laR2Z6MFk)
 
+[![Spider-Man The Movie All Cutscenes](https://img.youtube.com/vi/FyYTrrqZa5w/maxresdefault.jpg)](https://ytembed.macosxjs.com/?RnlZVHJycVphNXc)
+
 ## WS11WineCX20.0.4 (macOS Big Sur 32-bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
 
