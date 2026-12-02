@@ -66,9 +66,11 @@ NOTE: Make sure you have [Patch 1.3](https://community.pcgamingwiki.com/files/fi
 
 ## Screenshots
 
-![Game running](https://krystalgamer.github.io/static/images/open-tobey/it-works.png)
+[![Shot0000.png](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/it-works.png)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/it-works.png)
 
+[![Shot0000.png](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0000.png)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0000.png)
 
+[![Shot0001.png](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0001.png)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0001.png)
 
 ## Dev Environment
 
