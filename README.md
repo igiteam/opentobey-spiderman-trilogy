@@ -24,7 +24,7 @@ All three Spider-Man movie games, recreated on the original *Spider-Man: The Mov
 
 [![Spider-Man 3 PS2 PCSX2 v1.7.0](https://img.youtube.com/vi/bl5uDeTYSFI/maxresdefault.jpg)](https://www.youtube.com/watch?v=bl5uDeTYSFI)
 
-[![Spider-Man: The Movie Game - Intro (1080p)](https://img.youtube.com/vi/y_UciZGfz0Y/maxresdefault.jpg)](https://ytembed.macosxjs.com/?eV9VY2laR2Z6MFk)
+[![Spider-Man: The Movie Game  Intro](https://i.ytimg.com/vi/nPl1Cvbs2t8/hqdefault.jpg)](https://ytembed.macosxjs.com/?eV9VY2laR2Z6MFk)
 
 [![Spider-Man The Movie All Cutscenes](https://i.ytimg.com/vi/RcpGsm2jnc8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?RnlZVHJycVphNXc)
 
