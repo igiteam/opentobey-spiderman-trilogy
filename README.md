@@ -36,6 +36,8 @@ All three Spider-Man movie games, recreated on the original *Spider-Man: The Mov
 
 [![SPIDER-MAN 3 2007](https://img.youtube.com/vi/e5wUilOeOmg/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?ZTV3VWlsT2VPbWc)
 
+[![Danny Elfman - Spider-Man 2 Main Title](https://img.youtube.com/vi/x-qgkHhCA6Y/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?eC1xZ2tIaENBNlk)
+
 ## WS11WineCX20.0.4 (macOS Big Sur 32-bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
 
