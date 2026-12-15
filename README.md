@@ -30,6 +30,12 @@ All three Spider-Man movie games, recreated on the original *Spider-Man: The Mov
 
 [![Spider-Man The Movie All Cutscenes](https://i.ytimg.com/vi/RcpGsm2jnc8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?RnlZVHJycVphNXc)
 
+[![SPIDER-MAN 2002](https://img.youtube.com/vi/t06RUxPbp_c/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?dDA2UlV4UGJwX2M)
+
+[![Spider-Man 2 2004](https://img.youtube.com/vi/kficMW9vu8M/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?a2ZpY01XOXZ1OE0)
+
+[![SPIDER-MAN 3 2007](https://img.youtube.com/vi/e5wUilOeOmg/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?ZTV3VWlsT2VPbWc)
+
 ## WS11WineCX20.0.4 (macOS Big Sur 32-bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
 
