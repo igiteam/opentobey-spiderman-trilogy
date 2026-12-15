@@ -1,4 +1,4 @@
-# opentobey-spiderman-trilogy
+# spider-man-the-movie-spider-man-trilogy
 ## Spider-Man The Movie - Spider-Man The Movie Trilogy
 A recreation of *Spider-Man: The Movie*, *Spider-Man 2*, and *Spider-Man 3* — all three movies rebuilt in the **first game's engine** (*Spider-Man: The Movie*, 2002), so they can be extended, modded, and preserved.
 
@@ -8,10 +8,10 @@ A recreation of *Spider-Man: The Movie*, *Spider-Man 2*, and *Spider-Man 3* — 
 All three Spider-Man movie games, recreated on the original *Spider-Man: The Movie* (2002) engine. The first game's web-swinging, combat, and level design, carrying the story and set pieces of all three films — one engine, one continuous trilogy.
 
 ## GitHub Treeview
-[https://treegit.macosxjs.com/?url=igiteam/opentobey-spiderman-trilogy](https://treegit.macosxjs.com/?url=igiteam/opentobey-spiderman-trilogy)
+[https://treegit.macosxjs.com/?url=igiteam/spider-man-the-movie-spider-man-trilogy](https://treegit.macosxjs.com/?url=igiteam/spider-man-the-movie-spider-man-trilogy)
 
 ## GitHub Tree API (Direct JSON)
-[https://api.github.com/repos/igiteam/opentobey-spiderman-trilogy/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/opentobey-spiderman-trilogy/git/trees/main?recursive=1)
+[https://api.github.com/repos/igiteam/spider-man-the-movie-spider-man-trilogy/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/spider-man-the-movie-spider-man-trilogy/git/trees/main?recursive=1)
 
 ## Spider-Man The Movie Game — the base of the gameplay
 [![Spider-Man The Movie Game](https://img.youtube.com/vi/BVLAuS9X9Ic/maxresdefault.jpg)](https://www.youtube.com/watch?v=BVLAuS9X9Ic)
@@ -43,7 +43,7 @@ All three Spider-Man movie games, recreated on the original *Spider-Man: The Mov
 ## Reference Links
 [https://github.com/xdivorex-gif/spiderman-kraven-pc](https://github.com/xdivorex-gif/spiderman-kraven-pc)
 
-[https://github.com/igiteam/opentobey-spiderman-trilogy/releases/tag/assets](https://github.com/igiteam/opentobey-spiderman-trilogy/releases/tag/assets)
+[https://github.com/igiteam/spider-man-the-movie-spider-man-trilogy/releases/tag/assets](https://github.com/igiteam/spider-man-the-movie-spider-man-trilogy/releases/tag/assets)
 
 [https://github.com/igiteam/spiderman-2002-pc](https://github.com/igiteam/spiderman-2002-pc)
 
@@ -53,11 +53,11 @@ All three Spider-Man movie games, recreated on the original *Spider-Man: The Mov
 
 [https://github.com/SirSymo/SM2-Recomp](https://github.com/SirSymo/SM2-Recomp)
 
-[![Spider-Man: The Movie (Xbox)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/refs/heads/master/spider-man-the-movie-xbox-cover.png)](https://vimm.net/vault/26366)
+[![Spider-Man: The Movie (Xbox)](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/refs/heads/master/spider-man-the-movie-xbox-cover.png)](https://vimm.net/vault/26366)
 
-[![Spider-Man 2 (Xbox)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/refs/heads/master/spider-man-2-xbox-cover.png)](https://vimm.net/vault/26781)
+[![Spider-Man 2 (Xbox)](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/refs/heads/master/spider-man-2-xbox-cover.png)](https://vimm.net/vault/26781)
 
-[![Spider-Man 3 (PS2)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/refs/heads/master/spider-man-3-ps2-cover.png)](https://vimm.net/vault/69587)
+[![Spider-Man 3 (PS2)](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/refs/heads/master/spider-man-3-ps2-cover.png)](https://vimm.net/vault/69587)
 
 
 # open-tobey a Spider-Man: The Movie Game dissection
@@ -77,11 +77,11 @@ NOTE: Make sure you have [Patch 1.3](https://community.pcgamingwiki.com/files/fi
 
 ## Screenshots
 
-[![Shot0000.png](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/it-works.png)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/it-works.png)
+[![Shot0000.png](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/master/it-works.png)](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/master/it-works.png)
 
-[![Shot0000.png](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0000.png)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0000.png)
+[![Shot0000.png](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/master/Shot0000.png)](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/master/Shot0000.png)
 
-[![Shot0001.png](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0001.png)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/master/Shot0001.png)
+[![Shot0001.png](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/master/Shot0001.png)](https://raw.githubusercontent.com/igiteam/spider-man-the-movie-spider-man-trilogy/master/Shot0001.png)
 
 ## Dev Environment
 
